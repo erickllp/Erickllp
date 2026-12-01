@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/erickllp">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3FC488&center=true&vCenter=true&width=620&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Backend+com+Java+e+Python;APIs%2C+bancos+de+dados+e+regras+de+neg%C3%B3cio;Em+busca+de+est%C3%A1gio+em+backend+%F0%9F%9A%80" alt="Estudante de ADS, backend com Java e Python, em busca de estágio" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3FC488&center=true&vCenter=true&width=760&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Backend+com+Java+e+Python;APIs%2C+bancos+de+dados+e+regras+de+neg%C3%B3cio;Em+busca+de+est%C3%A1gio+em+backend+%F0%9F%9A%80" alt="Estudante de ADS, backend com Java e Python, em busca de estágio" />
   </a>
 </p>
 
